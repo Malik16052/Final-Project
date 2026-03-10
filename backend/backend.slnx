@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="RTXP.Application/RTXP.Application.csproj" Id="bf5e51f3-66a3-4e51-a37e-ffc986da2396" />
+    <Project Path="RTXP.Domain/RTXP.Domain.csproj" Id="7d6874a5-3d48-4eec-81f2-2857612cca56" />
+    <Project Path="RTXP.Infrastructure/RTXP.Infrastructure.csproj" Id="5bc88627-c90c-453b-8049-4f83daaa711f" />
+    <Project Path="RTXP.WebApi/RTXP.WebApi.csproj" />
+  </Folder>
+</Solution>
